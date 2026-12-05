@@ -1,27 +1,27 @@
-# person = {
-#     "name":"Paramesh",
-#     "age":30,
-#     "city":"Manama"
-# }
-# print(person)
+person = {
+    "name":"Paramesh",
+    "age":30,
+    "city":"Manama"
+}
+print(person)
 
-# print(person["name"])
-# # print(person.get("city"))
-# print(person["city"])
-# print (person.get("salary"))
-# print (person.get("salaray",0))
+print(person["name"])
+# print(person.get("city"))
+print(person["city"])
+print (person.get("salary"))
+print (person.get("salaray",0))
 
-# person["age"]= 31
-# person["job"] = "developer"
-# del person["city"]
-# print(person)
+person["age"]= 31
+person["job"] = "developer"
+del person["city"]
+print(person)
 
-# for key, value in person.items():
-#     print(f"{key} {value}")
+for key, value in person.items():
+    print(f"{key} {value}")
 
-# print(person.keys())
-# print(person.values())
-# print("age" in person)
+print(person.keys())
+print(person.values())
+print("age" in person)
 
 # List of dictionaries
 messages=[
